@@ -2620,6 +2620,7 @@ class MainWindow(object):
         self.ui_ad_top_category_label.set_text("")
 
         self.ui_ad_top_avgrate_label.set_text("")
+        self.ui_ad_top_download_label.set_text("")
         self.ui_ad_top_size_label.set_text("")
         self.ui_ad_top_depends_count_label.set_text("")
         self.ui_ad_description_label.set_text("")
