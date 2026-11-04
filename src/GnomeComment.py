@@ -24,9 +24,8 @@ class GnomeComment(object):
         # self.Logger.info("{} : {} {}".format(method, uri, dic))
         message = Soup.Message.new("POST", uri)
 
-        message.set_request('Content-type:application/json', Soup.MemoryUse.COPY, json.dumps(dic).encode('utf-8'))
+        message.set_request('application/json', Soup.MemoryUse.COPY, json.dumps(dic).encode('utf-8'))
 
-        message.request_headers.append('Content-type', 'application/json')
         self.session.send_async(message, None, self.on_finished, message, appname)
 
     def on_finished(self, session, result, message, appname):
