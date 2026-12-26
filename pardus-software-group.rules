@@ -1,5 +1,5 @@
 polkit.addRule(function(action, subject) {
-    if (subject.isInGroup("pardus-software")) {
+    if (subject.isInGroup("pardus-software") && subject.active && subject.local) {
         if (action.id == "tr.org.pardus.pkexec.pardus-software-action") {
             return polkit.Result.YES;
         }

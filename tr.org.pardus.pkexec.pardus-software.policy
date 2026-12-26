@@ -41,11 +41,11 @@
     <icon_name>preferences-system</icon_name>
     <defaults>
       <allow_any>auth_admin</allow_any>
-      <allow_inactive>yes</allow_inactive>
+      <allow_inactive>auth_admin</allow_inactive>
       <allow_active>yes</allow_active>
     </defaults>
     <annotate key="org.freedesktop.policykit.exec.path">/usr/share/pardus/pardus-software/src/AutoAptUpdate.py</annotate>
-    <annotate key="org.freedesktop.policykit.exec.allow_gui">true</annotate>
+    <annotate key="org.freedesktop.policykit.exec.allow_gui">false</annotate>
   </action>
 
   <action id="tr.org.pardus.pkexec.pardus-software-groupaction">
